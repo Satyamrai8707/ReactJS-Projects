@@ -1,0 +1,13 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  color: #ffff;
+}
+
+body{
+  background-color: #111;
+}
+#tasklist::-webkit-scrollbar{
+  display: none;
+}
